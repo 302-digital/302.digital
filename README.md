@@ -1,7 +1,10 @@
 # 302.digital
 
 Source of [302.digital](https://302.digital) — the website of 302 digital.
-Static pages served via GitHub Pages. No build step, no external assets.
+Static pages served by Cloudflare Workers static assets (`wrangler deploy`).
+No build step, no external assets.
+
+Everything served lives in `public/`:
 
 - `index.html` — main page
 - `blog/` — blog: `index.html` is the list, each post is a folder with its own `index.html`

@@ -1,0 +1,11 @@
+{
+  "name": "302-digital",
+  "compatibility_date": "2026-12-11",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "302.digital", "custom_domain": true }
+  ]
+}
