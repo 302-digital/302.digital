@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" data-l="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azerbaijan accounting for Odoo, in the open — 302 digital</title>
+<meta name="description" content="The 302 digital accounting localization for Azerbaijan for Odoo 18, 19 and 20 is public under LGPL-3.">
+<link rel="icon" href="/logo.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="/"><img src="/logo.png" alt="302"><span>302 digital</span></a>
+    <nav>
+      <a href="/#products"><span class="en">Products</span><span class="ru">Продукты</span><span class="az">Məhsullar</span></a>
+      <a href="/#odoo">Odoo</a>
+      <a href="/#method"><span class="en">How we work</span><span class="ru">Как работаем</span><span class="az">Necə işləyirik</span></a>
+      <a href="/#services"><span class="en">Services</span><span class="ru">Услуги</span><span class="az">Xidmətlər</span></a>
+      <a href="/blog/"><span class="en">Blog</span><span class="ru">Блог</span><span class="az">Bloq</span></a>
+      <a href="/#contact"><span class="en">Contact</span><span class="ru">Контакты</span><span class="az">Əlaqə</span></a>
+    </nav>
+    <button class="theme" type="button" aria-label="Light / dark theme" title="Light / dark"></button>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-set="az">AZ</button><button data-set="en">EN</button><button data-set="ru">RU</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap page">
+  <article class="post">
+    <a class="back" href="/blog/"><span class="en">← Blog</span><span class="ru">← Блог</span><span class="az">← Bloq</span></a>
+    <div class="meta">2026-12-11 · Odoo</div>
+
+    <div class="en">
+      <h1>Azerbaijan accounting for Odoo, in the open</h1>
+      <p class="lede">Odoo 19, the version we build on, has no official accounting localization for Azerbaijan. We wrote one for our own systems and published it.</p>
+      <h2>What is in it</h2>
+      <p>The repository <a href="https://github.com/302-digital/odoo-l10n-az" rel="noopener">302-digital/odoo-l10n-az</a> holds one module, <code>l10n_aze</code>:</p>
+      <ul>
+        <li>the unified chart of accounts of the Ministry of Finance: 194 accounts in 54 groups;</li>
+        <li>VAT at 18% and 0%, exempt operations, reverse charge and withholding taxes;</li>
+        <li>four fiscal positions and a VAT return report;</li>
+        <li>names in Azerbaijani, Russian and English.</li>
+      </ul>
+      <p>The module depends only on Odoo's own <code>account</code> module. There are branches for Odoo 18, 19 and 20, and we have installed and run the module on each of them. The licence is LGPL-3.</p>
+      <h2>What to check before you rely on it</h2>
+      <p>The row codes of the VAT return are ours. Check them against the current official form before filing anything. The module gives you a chart and taxes to keep books with; it does not file reports for you.</p>
+      <h2>Where it fits</h2>
+      <p>The localization is the bottom layer of what we build on Odoo Community Edition. Above it comes BOS, a common layer of business processes. It is free and open source too; its licence is AGPL-3, and it is currently in design. Only the industry editions on top are paid.</p>
+      <h2>How to try it</h2>
+      <ol>
+        <li>Add the repository, on the branch that matches your Odoo version, to your <code>addons_path</code>.</li>
+        <li>Install <b>Azerbaijan - Accounting</b>.</li>
+        <li>For a company with country Azerbaijan and currency AZN, choose the Azerbaijan chart under Accounting → Configuration → Settings → Fiscal Localization, before posting any entries.</li>
+      </ol>
+      <p>Issues and pull requests are welcome on GitHub. For questions or a project on Odoo, write to <a href="mailto:request@302.digital">request@302.digital</a>.</p>
+    </div>
+
+    <div class="ru">
+      <h1>Бухгалтерия Азербайджана для Odoo — в открытом коде</h1>
+      <p class="lede">В Odoo 19, на котором мы строим, нет официальной бухгалтерской локализации для Азербайджана. Мы написали её для своих систем и опубликовали.</p>
+      <h2>Что внутри</h2>
+      <p>В репозитории <a href="https://github.com/302-digital/odoo-l10n-az" rel="noopener">302-digital/odoo-l10n-az</a> один модуль, <code>l10n_aze</code>:</p>
+      <ul>
+        <li>единый план счетов Министерства финансов: 194 счёта в 54 группах;</li>
+        <li>НДС 18% и 0%, освобождённые операции, обратное начисление и налоги у источника;</li>
+        <li>четыре налоговые позиции и отчёт по декларации НДС;</li>
+        <li>названия на азербайджанском, русском и английском.</li>
+      </ul>
+      <p>Модуль зависит только от штатного модуля <code>account</code>. Есть ветки для Odoo 18, 19 и 20, и на каждой из этих версий мы модуль ставили и запускали. Лицензия — LGPL-3.</p>
+      <h2>Что проверить, прежде чем на него полагаться</h2>
+      <p>Коды строк декларации НДС — наши. Перед подачей сверьте их с действующей официальной формой. Модуль даёт план счетов и налоги для ведения учёта; отчётность за вас он не подаёт.</p>
+      <h2>Какое место он занимает</h2>
+      <p>Локализация — нижний слой того, что мы строим на Odoo Community Edition. Над ней идёт BOS, общий слой бизнес-процессов. Он тоже бесплатный и открытый; его лицензия — AGPL-3, сейчас он проектируется. Платные — только отраслевые надстройки сверху.</p>
+      <h2>Как попробовать</h2>
+      <ol>
+        <li>Добавьте репозиторий в <code>addons_path</code>, выбрав ветку под свою версию Odoo.</li>
+        <li>Установите модуль <b>Azerbaijan - Accounting</b>.</li>
+        <li>Для компании со страной Азербайджан и валютой AZN выберите азербайджанский план счетов в меню «Бухгалтерия → Настройка → Настройки → Налоговая локализация» — до первых проводок.</li>
+      </ol>
+      <p>Замечания и pull request'ы ждём на GitHub. С вопросами или проектом на Odoo пишите на <a href="mailto:request@302.digital">request@302.digital</a>.</p>
+    </div>
+
+    <div class="az">
+      <h1>Odoo üçün Azərbaycan mühasibatlığı — açıq kodda</h1>
+      <p class="lede">Üzərində qurduğumuz Odoo 19-da Azərbaycan üçün rəsmi mühasibat lokalizasiyası yoxdur. Biz onu öz sistemlərimiz üçün yazdıq və dərc etdik.</p>
+      <h2>İçində nə var</h2>
+      <p><a href="https://github.com/302-digital/odoo-l10n-az" rel="noopener">302-digital/odoo-l10n-az</a> repozitoriyasında bir modul var — <code>l10n_aze</code>:</p>
+      <ul>
+        <li>Maliyyə Nazirliyinin vahid hesablar planı: 54 qrupda 194 hesab;</li>
+        <li>ƏDV 18% və 0%, ƏDV-dən azad əməliyyatlar, əks hesablama (reverse charge) və ödəmə mənbəyində vergilər;</li>
+        <li>dörd vergi mövqeyi və ƏDV bəyannaməsi üzrə hesabat;</li>
+        <li>adlar Azərbaycan, rus və ingilis dillərində.</li>
+      </ul>
+      <p>Modul yalnız Odoo-nun standart <code>account</code> modulundan asılıdır. Odoo 18, 19 və 20 üçün budaqlar var və modulu bu versiyaların hər birində quraşdırıb işlətmişik. Lisenziya — LGPL-3.</p>
+      <h2>Ona etibar etməzdən əvvəl nəyi yoxlamalı</h2>
+      <p>ƏDV bəyannaməsinin sətir kodları bizimdir. Bəyannamə təqdim etməzdən əvvəl onları qüvvədə olan rəsmi forma ilə tutuşdurun. Modul uçot aparmaq üçün hesablar planı və vergilər verir; hesabatı sizin əvəzinizə təqdim etmir.</p>
+      <h2>Ümumi quruluşda yeri</h2>
+      <p>Lokalizasiya Odoo Community Edition üzərində qurduqlarımızın alt qatıdır. Onun üzərində BOS gəlir — biznes proseslərinin ümumi qatı. O da pulsuz və açıqdır; lisenziyası AGPL-3-dür, hazırda layihələndirilir. Yalnız üstdəki sahə üzrə əlavələr ödənişlidir.</p>
+      <h2>Necə sınamaq olar</h2>
+      <ol>
+        <li>Repozitoriyanı Odoo versiyanıza uyğun budaqla <code>addons_path</code>-a əlavə edin.</li>
+        <li><b>Azerbaijan - Accounting</b> modulunu quraşdırın.</li>
+        <li>Ölkəsi Azərbaycan, valyutası AZN olan şirkət üçün Accounting → Configuration → Settings → Fiscal Localization bölməsində Azərbaycan hesablar planını seçin — ilk yazılışlardan əvvəl.</li>
+      </ol>
+      <p>Qeydləri və pull request-ləri GitHub-da gözləyirik. Sualınız və ya Odoo üzərində layihəniz varsa, <a href="mailto:request@302.digital">request@302.digital</a> ünvanına yazın.</p>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 302 digital</span>
+    <span><a href="/blog/"><span class="en">Blog</span><span class="ru">Блог</span><span class="az">Bloq</span></a> · <a href="https://github.com/302-digital" rel="noopener">github.com/302-digital</a></span>
+  </div>
+</footer>
+
+<script src="/site.js"></script>
+</body>
+</html>
