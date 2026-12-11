@@ -1,6 +1,6 @@
 # 302.digital
 
-Source of [302.digital](https://302.digital) — the website of 302 digital.
+Source of [www.302.digital](https://www.302.digital) — the website of 302 digital.
 Static pages served by Cloudflare Workers static assets (`wrangler deploy`).
 No build step, no external assets.
 

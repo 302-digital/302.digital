@@ -9,9 +9,9 @@
     // the Worker runs first so that the apex can redirect to www
     "run_worker_first": true
   },
-  // set to "true" once www.302.digital is bound to this Worker
-  "vars": { "REDIRECT_APEX": "false" },
+  "vars": { "REDIRECT_APEX": "true" },
   "routes": [
+    { "pattern": "www.302.digital", "custom_domain": true },
     { "pattern": "302.digital", "custom_domain": true }
   ]
 }
